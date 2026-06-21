@@ -1,4 +1,4 @@
-Assignment 9 – Python Automation and Error Handling
+Python Automation and Error Handling
 
 Objective:
 Create a Python automation tool that scans a directory,
